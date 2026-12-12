@@ -7,6 +7,7 @@ require("dotenv").config();
 
 const app = express();
 
+// Configure the Google OAuth 2.0 strategy using the client credentials.
 passport.use(
   new GoogleStrategy(
     {
@@ -47,6 +48,7 @@ app.use(
 app.use(passport.initialize());
 app.use(passport.session()); // Persistent login sessions
 
+// A route that redirect users to the website home page
 app.get("/", (req, res) => {
   res.send(
     req.isAuthenticated()
@@ -55,6 +57,7 @@ app.get("/", (req, res) => {
   );
 });
 
+// A route that redirects users to log out from the website
 app.get("/logout", (req, res, next) => {
   req.logout(function (err) {
     if (err) {
@@ -64,6 +67,7 @@ app.get("/logout", (req, res, next) => {
   });
 });
 
+// A route that redirects users to the Google login page
 app.get(
   "/auth/google",
   passport.authenticate("google", {
@@ -72,6 +76,7 @@ app.get(
   }),
 );
 
+// Exchange the authorization code for an access token and authenticate the user.
 app.get(
   "/auth/google/callback",
   passport.authenticate("google", {
@@ -85,6 +90,7 @@ app.get(
   },
 );
 
+// Start the server at port 3000.
 app.listen(3000, (error) => {
   if (error) {
     console.error(`Error starting server: ${error}`);
