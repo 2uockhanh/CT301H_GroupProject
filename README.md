@@ -1,6 +1,6 @@
 # CT301H_GroupProject
 
-# Đều cần làm:
+# Điều cần làm:
 - Tạo OAuth Credentials trên Google Cloud Console
 + Đăng nhập vào Google Cloud Console
 + Vào Google Auth Platform -> Clients -> Chọn Create Clients
