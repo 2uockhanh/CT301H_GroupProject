@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#13233a">
+    <title>Research Portal | Sign in</title>
+    <link rel="stylesheet" href="/css/site-b.css">
+    <script src="/js/login.js" defer></script>
+</head>
+<body class="signin-page">
+    <main class="signin-layout">
+        <section class="signin-story" aria-labelledby="story-title">
+            <div class="story-inner">
+                <a class="brand signin-brand" href="/" aria-label="Research Portal home">
+                    <span class="brand-symbol" aria-hidden="true"><span>R</span></span>
+                    <span class="brand-name">Research<span>Portal</span></span>
+                </a>
+                <p class="overline"><span class="overline-mark"></span> CONNECTED THROUGH NEXUS SSO</p>
+                <h1 id="story-title">Ideas move further<br>when access is <em>simple.</em></h1>
+                <p class="story-copy">Research Portal is a separate service in the NEXUS identity demo. Sign in once and move between applications with the same account.</p>
+
+                <div class="journey-card" aria-label="How single sign-on works">
+                    <div class="journey-heading">
+                        <span>ONE IDENTITY</span>
+                        <span class="journey-line"></span>
+                        <span>TWO APPLICATIONS</span>
+                    </div>
+                    <div class="journey-items">
+                        <div class="journey-item">
+                            <span class="journey-icon nexus-icon">N</span>
+                            <span class="journey-text"><strong>NEXUS Workspace</strong><small>Identity provider</small></span>
+                            <span class="journey-check" aria-hidden="true">✓</span>
+                        </div>
+                        <div class="journey-item journey-item-current">
+                            <span class="journey-icon research-icon">R</span>
+                            <span class="journey-text"><strong>Research Portal</strong><small>Application B · this site</small></span>
+                            <span class="current-label">YOU ARE HERE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="story-note">If you already signed in to NEXUS, you’ll return here without entering your Google credentials again.</p>
+            </div>
+            <div class="story-decoration decoration-one" aria-hidden="true"></div>
+            <div class="story-decoration decoration-two" aria-hidden="true"></div>
+        </section>
+
+        <section class="signin-side" aria-labelledby="signin-title">
+            <div class="signin-card">
+                <div class="signin-card-top">
+                    <span class="app-avatar" aria-hidden="true">R</span>
+                    <span class="secure-label"><span aria-hidden="true">⌑</span> SECURE SIGN-IN</span>
+                </div>
+                <p class="card-overline">WELCOME TO RESEARCH PORTAL</p>
+                <h2 id="signin-title">Continue to your workspace</h2>
+                <p class="signin-description">Continue through NEXUS with your Google account. If you already signed in, you will return without entering your credentials again.</p>
+
+                <p class="signin-error" id="loginError" role="alert" hidden>
+                    Sign-in could not be completed. Please try again.
+                </p>
+
+                <a class="sso-button" href="/login">
+                    <span class="sso-button-icon nexus-button-icon" aria-hidden="true">N</span>
+                    <span>Continue with NEXUS</span>
+                    <span class="sso-button-arrow" aria-hidden="true">→</span>
+                </a>
+
+                <div class="signin-assurance">
+                    <span class="assurance-check" aria-hidden="true">✓</span>
+                    <p>Your Google password stays with Google. This site receives only the profile details needed for the demo.</p>
+                </div>
+            </div>
+            <p class="signin-footnote">CT301H · Network Security · SSO model demonstration</p>
+        </section>
+    </main>
+</body>
+</html>

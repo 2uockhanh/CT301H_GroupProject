@@ -1,9 +1,12 @@
 {
   "dependencies": {
+    "config": "^5.0.1",
+    "connect-mongo": "^6.0.0",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "express-session": "^1.19.0",
     "helmet": "^9.0.0",
+    "mongoose": "^9.13.4",
     "passport": "^0.7.0",
     "passport-google-oauth20": "^2.0.0"
   },
@@ -12,7 +15,7 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js"
+    "start": "node --watch --watch-preserve-output app.js"
   },
   "keywords": [],
   "author": "",
