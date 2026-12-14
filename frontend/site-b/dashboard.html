@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f6f8">
+    <title>Research Portal | Workspace</title>
+    <link rel="stylesheet" href="/css/site-b.css">
+    <script src="/js/dashboard.js" defer></script>
+</head>
+<body class="dashboard-page">
+    <div class="dashboard-shell">
+        <aside class="app-sidebar">
+            <a class="brand" href="/" aria-label="Research Portal home">
+                <span class="brand-symbol research-brand" aria-hidden="true"><span>R</span></span>
+                <span class="brand-name">Research<span>Portal</span></span>
+            </a>
+
+            <p class="sidebar-caption">WORKSPACE</p>
+            <nav class="app-navigation" aria-label="Main navigation">
+                <a class="nav-link active" href="#overview" aria-current="page"><span class="nav-icon">▦</span> Overview</a>
+                <a class="nav-link" href="#research"><span class="nav-icon">⌕</span> Research space</a>
+                <a class="nav-link" href="#account"><span class="nav-icon">◉</span> Account</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-app-label">IDENTITY PROVIDER</div>
+                <div class="provider-chip"><span class="provider-mark">N</span><span><strong>NEXUS SSO</strong><small>Connected</small></span><span class="provider-dot"></span></div>
+                <form action="/logout" method="post">
+                    <input type="hidden" name="_csrf" value="{{CSRF_TOKEN}}">
+                    <button class="sidebar-logout" type="submit"><span aria-hidden="true">↗</span> Log out</button>
+                </form>
+            </div>
+        </aside>
+
+        <div class="dashboard-main">
+            <header class="dashboard-header">
+                <div class="breadcrumbs"><span>Research Portal</span><b>/</b> Overview</div>
+                <div class="header-account">
+                    <span class="header-status"><span class="live-dot"></span> SSO active</span>
+                    <span class="header-avatar" id="userAvatar" aria-hidden="true">U</span>
+                    <span class="header-name" id="headerName">Google user</span>
+                </div>
+            </header>
+
+            <main class="dashboard-content" id="overview">
+                <section class="page-heading">
+                    <div>
+                        <p class="page-eyebrow">RESEARCH WORKSPACE</p>
+                        <h1>Welcome back, <span id="userName">Google user</span></h1>
+                        <p class="page-subtitle">Your second application is ready with your NEXUS identity.</p>
+                    </div>
+                    <span class="workspace-badge"><span class="live-dot"></span> APPLICATION B</span>
+                </section>
+
+                <section class="session-banner" aria-live="polite">
+                    <span class="session-symbol" aria-hidden="true">✓</span>
+                    <div class="session-copy">
+                        <strong id="sessionTitle">Checking your SSO session…</strong>
+                        <p id="sessionMessage">Confirming your identity with NEXUS.</p>
+                    </div>
+                    <span class="session-state" id="sessionBadge">CHECKING</span>
+                </section>
+
+                <section class="overview-grid">
+                    <article class="research-card" id="research">
+                        <div class="research-card-heading">
+                            <span class="research-card-icon" aria-hidden="true">R</span>
+                            <span class="subtle-label">YOUR WORKSPACE</span>
+                        </div>
+                        <p class="card-eyebrow">RESEARCH LIBRARY</p>
+                        <h2>A clear space for<br>your next discovery.</h2>
+                        <p class="research-description">This service-provider site is connected to the NEXUS SSO model. Research tools can be added here as the project grows.</p>
+                        <div class="workspace-items">
+                            <div><span class="item-symbol">⌕</span><span><strong>Research notes</strong><small>Organize ideas and references</small></span><span class="item-state">COMING SOON</span></div>
+                            <div><span class="item-symbol">▧</span><span><strong>Team projects</strong><small>Keep shared work together</small></span><span class="item-state">COMING SOON</span></div>
+                            <div><span class="item-symbol">◫</span><span><strong>Shared resources</strong><small>Find material from your team</small></span><span class="item-state">COMING SOON</span></div>
+                        </div>
+                    </article>
+
+                    <article class="account-card" id="account">
+                        <div class="account-card-heading">
+                            <div><p class="card-eyebrow">ACCOUNT</p><h2>Your identity</h2></div>
+                            <span class="account-lock" aria-hidden="true">⌑</span>
+                        </div>
+                        <div class="account-person">
+                            <span class="account-avatar" id="profileAvatar" aria-hidden="true">U</span>
+                            <span><strong id="profileName">Loading…</strong><small>Authenticated with Google</small></span>
+                        </div>
+                        <dl class="account-details">
+                            <div><dt>EMAIL ADDRESS</dt><dd id="profileEmail">Loading…</dd></div>
+                            <div><dt>IDENTITY PROVIDER</dt><dd><span class="google-mark">G</span> Google</dd></div>
+                            <div><dt>APPLICATION SESSION</dt><dd><span class="account-live-dot"></span> Active on Research Portal</dd></div>
+                        </dl>
+                    </article>
+                </section>
+
+                <section class="flow-section" id="connection">
+                    <div class="section-title"><div><p class="card-eyebrow">HOW YOU GOT HERE</p><h2>One sign-in, two applications</h2></div><span class="flow-caption">SSO FLOW</span></div>
+                    <div class="flow-track">
+                        <div class="flow-node"><span class="flow-node-icon google-node">G</span><span><strong>Google</strong><small>Identity provider</small></span></div>
+                        <span class="flow-arrow" aria-hidden="true">→</span>
+                        <div class="flow-node"><span class="flow-node-icon nexus-node">N</span><span><strong>NEXUS</strong><small>Central sign-in</small></span></div>
+                        <span class="flow-arrow" aria-hidden="true">→</span>
+                        <div class="flow-node current-node"><span class="flow-node-icon portal-node">R</span><span><strong>Research Portal</strong><small>Application B · active</small></span></div>
+                        <a class="return-link" href="http://localhost:3000/dashboard.html">Open NEXUS Workspace <span aria-hidden="true">↗</span></a>
+                    </div>
+                </section>
+
+                <footer class="dashboard-footer"><span>Research Portal · CT301H Network Security</span><span>Protected by NEXUS SSO</span></footer>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

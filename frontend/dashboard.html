@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS SSO | Dashboard</title>
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+    <script src="./js/dashboard.js" defer></script>
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <div class="brand-icon">N</div>
+                <span>NEXUS<span class="brand-light">.SSO</span></span>
+            </div>
+
+            <div class="workspace-label">WORKSPACE</div>
+
+            <nav class="sidebar-nav">
+
+                <a href="#overview" class="nav-item active">
+                    <span class="nav-icon">▦</span>
+                    <span>Overview</span>
+                </a>
+
+                <a href="#applications" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Applications</span>
+                </a>
+
+                <a href="#account" class="nav-item">
+                    <span class="nav-icon">◉</span>
+                    <span>My Account</span>
+                </a>
+
+                <a href="#security" class="nav-item">
+                    <span class="nav-icon">⬡</span>
+                    <span>Security</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-user">
+                    <button class="profile-trigger" id="profileMenuButton" type="button"
+                        aria-label="Open profile" aria-expanded="false" aria-controls="profileMenu">
+                        <span class="user-avatar js-user-avatar" aria-hidden="true">U</span>
+                        <span class="sidebar-user-info">
+                            <strong class="js-user-name">Google user</strong>
+                            <span class="js-user-email">Signed in with Google</span>
+                        </span>
+                    </button>
+
+                    <div class="profile-menu" id="profileMenu" aria-label="Profile options" hidden>
+                        <div class="profile-menu-heading">
+                            <span class="user-avatar js-user-avatar" aria-hidden="true">U</span>
+                            <span class="profile-menu-details">
+                                <strong class="js-user-name">Google user</strong>
+                                <span class="js-user-email">Signed in with Google</span>
+                            </span>
+                        </div>
+                        <form class="logout-form" action="/logout" method="post">
+                            <input type="hidden" name="_csrf" value="{{CSRF_TOKEN}}">
+                            <button id="logoutButton" class="logout-button" type="submit">
+                                <span class="logout-icon" aria-hidden="true">↗</span>
+                                <span>Logout</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="breadcrumb">
+                    Workspace <span>/</span> Overview
+                </div>
+
+                <div class="topbar-actions">
+
+                    <div class="system-status">
+                        <span class="status-dot"></span>
+                        NEXUS SSO DEMO
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+            <div class="page-content">
+
+                <!-- WELCOME -->
+                <section class="welcome-section" id="overview">
+
+                    <div>
+                        <div class="page-eyebrow">
+                            YOUR IDENTITY WORKSPACE
+                        </div>
+
+                        <h1>Welcome back, <span class="js-user-name">Google user</span> <span>✦</span></h1>
+
+                        <p>
+                            Review your Google session and the applications connected through NEXUS SSO.
+                        </p>
+                    </div>
+
+                    <div class="welcome-date">
+                        <span> TODAY</span>
+                        <strong id="currentDate">--</strong>
+                    </div>
+
+                </section>
+
+
+                <!-- SECURITY BANNER -->
+                <section class="security-banner" id="security">
+
+                    <div class="security-banner-icon">⬡</div>
+
+                    <div class="security-banner-content">
+                        <strong id="sessionTitle">Checking your Google session</strong>
+                        <p id="sessionMessage" role="status">
+                            Your session will appear here after it is confirmed by the backend.
+                        </p>
+                    </div>
+
+                    <span class="preview-badge" id="sessionBadge">CHECKING</span>
+
+                </section>
+
+
+                <!-- STATISTICS -->
+                <section class="stats-grid">
+
+                    <article class="stat-card">
+
+                        <div class="stat-top">
+                            <span>APPLICATIONS IN THIS MODEL</span>
+                            <div class="stat-icon blue">▣</div>
+                        </div>
+
+                        <div class="stat-value">02</div>
+
+                        <div class="stat-description">
+                            Two example service providers
+                        </div>
+
+                    </article>
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-top">
+                            <span>IDENTITY PROVIDER</span>
+                            <div class="stat-icon purple">◉</div>
+                        </div>
+
+                        <div class="stat-value">Google</div>
+
+                        <div class="stat-description">
+                            Configured authentication provider
+                        </div>
+
+                    </article>
+
+
+                </section>
+
+
+                <!-- APPLICATIONS -->
+                <section class="applications-section" id="applications">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <div class="section-eyebrow">
+                                APPLICATION ECOSYSTEM
+                            </div>
+
+                            <h2>Applications in the model</h2>
+
+                            <p>
+                                These sample services illustrate the target SSO setup.
+                            </p>
+                        </div>
+
+                        <span class="application-count">02 APPLICATIONS</span>
+
+                    </div>
+
+
+                    <div class="application-grid">
+
+                        <!-- APPLICATION A -->
+                        <article class="application-card">
+
+                            <div class="application-card-top">
+                                <div class="application-logo learning">
+                                    L
+                                </div>
+
+                                <span class="application-tag">
+                                    APPLICATION A
+                                </span>
+                            </div>
+
+                            <h3>Learning Portal</h3>
+
+                            <p>
+                                Your central space for learning resources,
+                                courses and academic activities.
+                            </p>
+
+                            <div class="application-meta">
+                                <span class="app-status"></span>
+                                Planned integration
+                            </div>
+
+                        </article>
+
+
+                        <!-- APPLICATION B -->
+                        <article class="application-card">
+
+                            <div class="application-card-top">
+                                <div class="application-logo research">
+                                    R
+                                </div>
+
+                                <span class="application-tag purple-tag">
+                                    APPLICATION B
+                                </span>
+                            </div>
+
+                            <h3>Research Portal</h3>
+
+                            <p>
+                                Explore research projects, academic
+                                documents and collaborative resources.
+                            </p>
+
+                            <div class="application-meta">
+                                <span class="app-status available"></span>
+                                SSO demo available
+                            </div>
+
+                            <a class="application-launch" href="http://localhost:3001">
+                                Open Research Portal <span aria-hidden="true">↗</span>
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ACCOUNT INFORMATION -->
+                <section class="account-section" id="account">
+
+                    <div class="section-heading">
+                        <div>
+                            <div class="section-eyebrow">
+                                IDENTITY MANAGEMENT
+                            </div>
+
+                            <h2>Account Information</h2>
+
+                            <p>
+                                Account details received from Google during sign-in.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="account-card">
+
+                        <div class="account-profile">
+
+                            <div class="large-avatar js-user-avatar">U</div>
+
+                            <div>
+                                <strong class="js-user-name">Google user</strong>
+                                <span>Google account</span>
+                            </div>
+
+                        </div>
+
+                        <div class="account-details">
+
+                            <div class="detail-item">
+                                <span>DISPLAY NAME</span>
+                                <strong id="profileName">Loading profile…</strong>
+                            </div>
+
+                            <div class="detail-item">
+                                <span>EMAIL ADDRESS</span>
+                                <strong id="profileEmail">Loading profile…</strong>
+                            </div>
+
+                            <div class="detail-item">
+                                <span>IDENTITY PROVIDER</span>
+                                <strong>Google OAuth</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- FOOTER -->
+                <footer class="dashboard-footer">
+
+                    <span>© 2026 NEXUS SSO Platform</span>
+
+                    <span>
+                        SSO concept · Google sign-in preview
+                    </span>
+
+                </footer>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

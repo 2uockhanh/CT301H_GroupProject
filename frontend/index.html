@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS SSO | Secure Authentication</title>
+
+    <link rel="stylesheet" href="./css/login.css">
+    <script src="./js/login.js" defer></script>
+</head>
+
+<body>
+
+    <main class="auth-layout">
+
+        <!-- LEFT PANEL -->
+        <section class="brand-panel">
+
+            <div class="brand-content">
+
+                <div class="brand-logo">
+                    <div class="logo-icon">N</div>
+                    <span>NEXUS<span class="logo-light">.SSO</span></span>
+                </div>
+
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        SSO CONCEPT · GOOGLE OAUTH DEMO
+                    </div>
+
+                    <h1>
+                        One identity.<br>
+                        <span>Infinite possibilities.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        NEXUS authenticates your Google account and issues a
+                        one-time SSO handoff to the connected Research Portal.
+                    </p>
+
+                    <div class="connection-visual">
+
+                        <div class="connection-line"></div>
+
+                        <div class="identity-node">
+                            <div class="node-icon">N</div>
+                            <span>Identity Provider</span>
+                            <small>Central Authentication</small>
+                        </div>
+
+                        <div class="app-node app-one">
+                            <div class="app-icon">A</div>
+                            <span>Application A</span>
+                        </div>
+
+                        <div class="app-node app-two">
+                            <div class="app-icon">B</div>
+                            <span>Application B</span>
+                        </div>
+
+                    </div>
+
+                    <div class="feature-list">
+
+                        <div class="feature-item">
+                            <span class="feature-check">✓</span>
+                            <span>Google sign-in demo</span>
+                        </div>
+
+                        <div class="feature-item">
+                            <span class="feature-check">✓</span>
+                            <span>Backend-managed session</span>
+                        </div>
+
+                        <div class="feature-item">
+                            <span class="feature-check">✓</span>
+                            <span>Two websites connected through NEXUS</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="brand-footer">
+                    © 2026 NEXUS SSO Platform. All rights reserved.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT PANEL -->
+        <section class="login-panel">
+
+            <div class="login-container">
+
+                <div class="mobile-logo">
+                    <div class="logo-icon">N</div>
+                    <span>NEXUS<span class="logo-light">.SSO</span></span>
+                </div>
+
+                <div class="login-heading">
+
+                    <div class="welcome-label">
+                    WELCOME TO NEXUS
+                    </div>
+
+                    <h2>Sign in to your account</h2>
+
+                    <p>
+                        Access your workspace with one secure account.
+                    </p>
+
+                    <p class="login-error" id="loginError" role="alert" hidden>
+                        Google sign-in could not be completed. Please try again.
+                    </p>
+
+                </div>
+
+                <div class="login-form">
+
+                    <div class="security-badge">
+                        <span class="security-icon">✦</span>
+                        Secure authentication powered by Google
+                    </div>
+
+                    <button class="google-button" id="googleLogin">
+
+                        <svg viewBox="0 0 48 48" aria-hidden="true">
+                            <path fill="#EA4335"
+                                d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+                            <path fill="#4285F4"
+                                d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.25 5.48-4.73 7.18l7.28 5.65c4.25-3.92 7.49-9.72 7.49-17.3z"/>
+                            <path fill="#FBBC05"
+                                d="M10.54 28.59a14.5 14.5 0 0 1 0-9.18l-7.98-6.19a24 24 0 0 0 0 21.56l7.98-6.19z"/>
+                            <path fill="#34A853"
+                                d="M24 48c6.47 0 11.9-2.13 15.86-5.8l-7.28-5.65c-2.02 1.36-4.6 2.16-8.58 2.16-6.26 0-11.57-4.22-13.46-9.92l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+                        </svg>
+
+                        <span>Continue with Google</span>
+
+                        <span class="button-arrow">→</span>
+
+                    </button>
+
+                    <div class="divider">
+                        <span></span>
+                        <p>SECURE ACCESS</p>
+                        <span></span>
+                    </div>
+
+                    <div class="information-card">
+
+                        <div class="information-icon">⌑</div>
+
+                        <div>
+                            <strong>SSO model preview</strong>
+                            <p>
+                                Google verifies your identity. NEXUS then provides a one-time sign-in handoff to Research Portal.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="privacy-note">
+                        Your account is protected through Google's
+                        authentication service.
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="login-footer">
+                <span>Google OAuth 2.0 demo</span>
+                <span>Project 08 · Network Security</span>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

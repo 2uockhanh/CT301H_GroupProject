@@ -15,7 +15,7 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js"
+    "start": "node --watch --watch-preserve-output app.js"
   },
   "keywords": [],
   "author": "",
